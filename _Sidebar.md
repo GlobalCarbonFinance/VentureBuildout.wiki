@@ -4,7 +4,7 @@
 * Iteration Plans
 * Development Process
 * Issue Tracking
-  *　Key Issues
+ *　Key Issues
 　*　Search Issues
 　*　Issue Grooming
 　*　Running the Endgame

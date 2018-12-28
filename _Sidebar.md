@@ -4,11 +4,11 @@
 * Iteration Plans
 * Development Process
 * Issue Tracking
- *　Key Issues
-　*　Search Issues
-　*　Issue Grooming
-　*　Running the Endgame
-　*　Related Projects
+　* Key Issues
+　* Search Issues
+　* Issue Grooming
+　* Running the Endgame
+　* Related Projects
 
 ### Contributing
 

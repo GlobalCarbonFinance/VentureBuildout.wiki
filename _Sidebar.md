@@ -4,12 +4,13 @@
 * Iteration Plans
 * Development Process
 * Issue Tracking
-** Community Issue Tracking
-** Keybinding Issues
-** Search Issues
-** Issue Grooming
-** Running the Endgame
-** Related Projects
+  * Community Issue Tracking
+
+Keybinding Issues
+Search Issues
+Issue Grooming
+Running the Endgame
+Related Projects
 
 ### Contributing
 

@@ -1,19 +1,14 @@
 ### Project Management
 
 * [Roadmap](/GlobalCarbonFinance/VentureBuildout/wiki/Roadmap)
-* Iteration Plans
+* [Iteration Plans](/GlobalCarbonFinance/VentureBuildout/wiki/IterationPlans)
 * Development Process
-* Issue Tracking
-　* * Key Issues
-　* Search Issues
-　* Issue Grooming
-　* Running the Endgame
-　* Related Projects
+* Issue Tracking　
 
 ### Contributing
 
 * How to Contribute
-* Submitting Bugs and Suggestions
+* Submitting Suggestions
 * Feedback Channels
 * Contributor License Agreement
 
